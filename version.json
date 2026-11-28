@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.9/intent-capsule.apk",
-  "notes": "统一应用状态栏和顶部安全区的主题色，修复设置等页面顶部露出桌面壁纸的问题。"
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.10/intent-capsule.apk",
+  "notes": "从相机返回桌面时，「问小布」向左移动，右侧显示分享图片的提示气泡，6 秒后自动收起。"
 }
