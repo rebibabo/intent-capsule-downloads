@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.7/intent-capsule.apk",
-  "notes": "更新双页桌面和底栏图标，修复 Android 输入法遮挡、助手状态栏背景、小布建议触摸滑动和设置项按压反馈。"
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.8/intent-capsule.apk",
+  "notes": "修复桌面横向滑动时图标和卡片在屏幕两侧提前被截断的问题，保留翻页停稳后的留白。"
 }
