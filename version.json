@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/JustinWong645/intent-capsule-downloads/v1.0.3/intent-capsule.apk",
-  "notes": "Android 使用系统状态栏，桌面壁纸延伸到前置摄像头两侧。移除页面底部的模拟手势横条，电脑预览保留模拟状态栏。"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.6/intent-capsule.apk",
+  "notes": "切换 OTA 下载仓库到 rebibabo"
 }
