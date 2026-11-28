@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/JustinWong645/intent-capsule-downloads/v1.0.2/intent-capsule.apk",
-  "notes": "修复软件更新检查，支持免登录查询公开版本清单并下载安装包。"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/JustinWong645/intent-capsule-downloads/v1.0.3/intent-capsule.apk",
+  "notes": "Android 使用系统状态栏，桌面壁纸延伸到前置摄像头两侧。移除页面底部的模拟手势横条，电脑预览保留模拟状态栏。"
 }
