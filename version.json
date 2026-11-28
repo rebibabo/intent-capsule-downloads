@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.10/intent-capsule.apk",
-  "notes": "从相机返回桌面时，「问小布」向左移动，右侧显示分享图片的提示气泡，6 秒后自动收起。"
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.11/intent-capsule.apk",
+  "notes": "Add nine simulated camera shots and photo review"
 }
