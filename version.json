@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.6/intent-capsule.apk",
-  "notes": "切换 OTA 下载仓库到 rebibabo"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.7/intent-capsule.apk",
+  "notes": "更新双页桌面和底栏图标，修复 Android 输入法遮挡、助手状态栏背景、小布建议触摸滑动和设置项按压反馈。"
 }
