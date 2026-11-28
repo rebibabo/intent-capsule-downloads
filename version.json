@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/JustinWong645/intent-capsule-downloads/v1.0.2/intent-capsule.apk",
+  "notes": "修复软件更新检查，支持免登录查询公开版本清单并下载安装包。"
+}
