@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.8/intent-capsule.apk",
-  "notes": "修复桌面横向滑动时图标和卡片在屏幕两侧提前被截断的问题，保留翻页停稳后的留白。"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.9/intent-capsule.apk",
+  "notes": "统一应用状态栏和顶部安全区的主题色，修复设置等页面顶部露出桌面壁纸的问题。"
 }
