@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.11/intent-capsule.apk",
-  "notes": "Add nine simulated camera shots and photo review"
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.12/intent-capsule.apk",
+  "notes": "新增「猜你想做」照片精选、拼图与相册，以及耳机截图比较。实验室支持切换体验版本、重放场景，并附体验指南。"
 }
