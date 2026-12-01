@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.13/intent-capsule.apk",
-  "notes": "桌面新增小布点。出现强意图时，小布点旁会弹出灯泡和「猜你想做」胶囊。轻点可查看全部意图，长按可关闭提示。点击「问小布」直接进入助手。"
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.14/intent-capsule.apk",
+  "notes": "修复点按小布点、「猜你想做」胶囊和「可能的意图」列表关闭按钮时闪现蓝色矩形的问题。"
 }
