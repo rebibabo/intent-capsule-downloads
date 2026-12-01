@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.12/intent-capsule.apk",
-  "notes": "新增「猜你想做」照片精选、拼图与相册，以及耳机截图比较。实验室支持切换体验版本、重放场景，并附体验指南。"
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.13/intent-capsule.apk",
+  "notes": "桌面新增小布点。出现强意图时，小布点旁会弹出灯泡和「猜你想做」胶囊。轻点可查看全部意图，长按可关闭提示。点击「问小布」直接进入助手。"
 }
