@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.16/intent-capsule.apk",
-  "notes": "意图胶囊展开 5 秒后收回，仅留一盏小灯。同一条建议只主动出现一次，点小布点即可找回。意图列表采用液态玻璃渐变，按文案长度靠右排列，背景虚化更轻。"
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.17/intent-capsule.apk",
+  "notes": "桌面平时显示「问小布」，点按进入助手。有强意图时，原位变成带暖黄边框的小布点，新建议到来时亮一次。点小布点展开意图列表，最强建议排在第一。"
 }
