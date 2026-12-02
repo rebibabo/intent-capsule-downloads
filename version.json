@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.14/intent-capsule.apk",
-  "notes": "修复点按小布点、「猜你想做」胶囊和「可能的意图」列表关闭按钮时闪现蓝色矩形的问题。"
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.15/intent-capsule.apk",
+  "notes": "更新相机取景界面和照片整理流程，支持从相册重新拍摄，点击桌面推荐直接进入本组精选。"
 }
