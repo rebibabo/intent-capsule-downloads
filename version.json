@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.20/intent-capsule.apk",
-  "notes": "优化相机取景、录像计时和拍照动效，更新相册。小布可接收视频剪辑请求，交接提示上移并显示小布头像。"
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.21/intent-capsule.apk",
+  "notes": "拍照取景采用 3:4，录像取景采用 9:16。切换模式时对齐顶栏、焦段行、快门和模式栏，改善较矮屏幕的控件间距和 0.6× 预览。"
 }
