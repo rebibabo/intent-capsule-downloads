@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.22/intent-capsule.apk",
-  "notes": "修复桌面小布建议卡片停靠后露出相邻卡片边缘的问题。"
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.23/intent-capsule.apk",
+  "notes": "新增小红书热门曲目推荐、演奏剪辑和作品发布参考。桌面问小布胶囊显示后台剪辑状态，助手二级页采用磨砂玻璃顶栏。"
 }
