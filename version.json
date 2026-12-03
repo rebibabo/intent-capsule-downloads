@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.17/intent-capsule.apk",
-  "notes": "桌面平时显示「问小布」，点按进入助手。有强意图时，原位变成带暖黄边框的小布点，新建议到来时亮一次。点小布点展开意图列表，最强建议排在第一。"
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.18/intent-capsule.apk",
+  "notes": "桌面平时显示「问小布」。有新的强意图时，小布头像和一句建议自动展开，边缘泛起暖黄光。约 5 秒后恢复「问小布」。点按展开的建议可查看意图列表，稍后也可从助手的「小布菜单 → 刚才的建议」回看。"
 }
