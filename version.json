@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.19/intent-capsule.apk",
-  "notes": "小布首页以信息流展示弱意图推荐，支持歌曲、比价和地图直达。强意图仅在桌面提醒，可直接进入照片精选或耳机对比。移除旧胶囊页面。"
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.20/intent-capsule.apk",
+  "notes": "优化相机取景、录像计时和拍照动效，更新相册。小布可接收视频剪辑请求，交接提示上移并显示小布头像。"
 }
