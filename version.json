@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.23/intent-capsule.apk",
-  "notes": "新增小红书热门曲目推荐、演奏剪辑和作品发布参考。桌面问小布胶囊显示后台剪辑状态，助手二级页采用磨砂玻璃顶栏。"
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.24/intent-capsule.apk",
+  "notes": "新增便签列表和 Todo 编辑场景。退出便签回到桌面后，小布提示「记得为你的创作粉丝填填坑」，驻留 5 秒。"
 }
