@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.24/intent-capsule.apk",
-  "notes": "新增便签列表和 Todo 编辑场景。退出便签回到桌面后，小布提示「记得为你的创作粉丝填填坑」，驻留 5 秒。"
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.25/intent-capsule.apk",
+  "notes": "更新《爱乐之城》推荐封面与海边钢琴草稿封面，统一使用系统蓝按钮和标签。草稿默认封面文字为 La La Land，点按「查看成片」即可预览。"
 }
