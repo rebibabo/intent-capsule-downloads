@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.25/intent-capsule.apk",
-  "notes": "更新《爱乐之城》推荐封面与海边钢琴草稿封面，统一使用系统蓝按钮和标签。草稿默认封面文字为 La La Land，点按「查看成片」即可预览。"
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.26/intent-capsule.apk",
+  "notes": "更新设置、小布助手和小红书草稿界面。练琴曲单可从底部查看选曲来源；作品发布参考支持放大封面，一键打开草稿继续编辑。保存草稿时会在按钮上方显示简短提示。"
 }
