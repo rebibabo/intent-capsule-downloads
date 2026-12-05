@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.30/intent-capsule.apk",
-  "notes": "修复手机点按钢琴创作参考卡片时的蓝框。首次选择自由体验后，演示控制台图标和重置新手指引入口会显示红点。控制台已精简，两个场景只在关键选择处显示一句用户想法，左滑返回时只保留箭头。"
+  "versionCode": 32,
+  "versionName": "1.0.31",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.31/intent-capsule.apk",
+  "notes": "音乐创作第 9 步会高亮剪辑胶囊，点一下就开始剪辑。到店检修建议用两行说明推荐原因，黑灰直线扫光每 3 秒从左向右扫过文字。"
 }
