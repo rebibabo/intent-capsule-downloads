@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.34",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.34/intent-capsule.apk",
-  "notes": "桌面名称改为「小布知意」，应用图标和启动画面换成暖白底的小布形象。"
+  "versionCode": 36,
+  "versionName": "1.0.35",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.35/intent-capsule.apk",
+  "notes": "音乐创作、到店检修的体验完成提示和「前往设置」指引现在从屏幕底部滑出。"
 }
