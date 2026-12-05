@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.26/intent-capsule.apk",
-  "notes": "更新设置、小布助手和小红书草稿界面。练琴曲单可从底部查看选曲来源；作品发布参考支持放大封面，一键打开草稿继续编辑。保存草稿时会在按钮上方显示简短提示。"
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.27/intent-capsule.apk",
+  "notes": "新增钢琴创作指引，从浏览《多远都要在一起》到录制演奏、查看发布参考和小红书草稿。每步提示都可单独收起。相机开始和停止录制时保持取景稳定，支持暂停、继续和抓拍，停止后直接回到待机工具栏。"
 }
