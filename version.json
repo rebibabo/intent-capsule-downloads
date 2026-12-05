@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.27",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.27/intent-capsule.apk",
-  "notes": "新增钢琴创作指引，从浏览《多远都要在一起》到录制演奏、查看发布参考和小红书草稿。每步提示都可单独收起。相机开始和停止录制时保持取景稳定，支持暂停、继续和抓拍，停止后直接回到待机工具栏。"
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.28/intent-capsule.apk",
+  "notes": "新增「到店检修」场景。查看电池、浏览器和高德地图后，点桌面建议可直达 OPPO 商城的网点查询页。音乐创作在查看小红书草稿后完成。首次完成任一场景，会单独引导你在设置里找到「意图提示」开关。修复退出设置时「问小布」胶囊提前出现的问题。"
 }
