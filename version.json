@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.0.32",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.32/intent-capsule.apk",
-  "notes": "音乐创作场景中，「发布参考整理好了」胶囊上方会显示「常分享作品 → 录下演奏 → 剪辑视频」，说明小布为什么猜你想把演奏发到小红书。"
+  "versionCode": 34,
+  "versionName": "1.0.33",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.33/intent-capsule.apk",
+  "notes": "先体验音乐创作或到店检修，首个场景结束后都会通过系统弹框提示管理桌面建议。回到完成提示后，点「体验另一个场景」即可继续。"
 }
