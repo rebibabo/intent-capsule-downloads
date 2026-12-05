@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.28/intent-capsule.apk",
-  "notes": "新增「到店检修」场景。查看电池、浏览器和高德地图后，点桌面建议可直达 OPPO 商城的网点查询页。音乐创作在查看小红书草稿后完成。首次完成任一场景，会单独引导你在设置里找到「意图提示」开关。修复退出设置时「问小布」胶囊提前出现的问题。"
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkUrl": "https://raw.githubusercontent.com/rebibabo/intent-capsule-downloads/v1.0.29/intent-capsule.apk",
+  "notes": "首次打开直接显示「欢迎体验小布知意」和两个场景，修复桌面先闪现的问题。加载期间点选场景也会生效。"
 }
